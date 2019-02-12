@@ -1,4 +1,4 @@
-# To be researched
+# To be Researched
 * Juice for hack and slash
 * AI map generation and behavior
 * Optimizing map size (how big can it be without lag)
