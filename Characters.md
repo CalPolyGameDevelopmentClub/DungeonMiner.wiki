@@ -1,14 +1,23 @@
-# Stats
+# Player Characters
+## Stats
 * Power
 * Speed
 * What else?
 
-## Character Classes
+## Controls
+| Action | Axis | Input |
+|:---|:---|:---|
+| Movement | | Left Joystick / D-Pad | 
+| Direction | | Right Joystick | 
+| Attack / Dig | | Right Trigger |
+| Special | | Right Bumper | 
+| Dodge roll | | Left Trigger/Bumper | 
+| Taunt | | Buttons | 
+
+## Classes
 * Demolitions (Felix)
 * Monk (Megan)
 * Warrior (Evan)
-   * Tank
 * Wizard (Ansley)
 * Cleric (Joe)
-   * Off Tank
 * Thief (Mitch)
