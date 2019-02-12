@@ -4,4 +4,4 @@
 * Optimizing map size (how big can it be without lag)
 * Event System
 * Nice 2D lighting
-Best practices for building a pixelated game
+* Best practices for building a pixelated game
