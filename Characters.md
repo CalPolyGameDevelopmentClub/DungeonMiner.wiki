@@ -1,1 +1,4 @@
-Classes
+# Stats
+* Power
+* Speed
+* What else?
