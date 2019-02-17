@@ -1,6 +1,6 @@
 # DungeonMiner Wiki
 
-# Design Choices:
+## Design Choices:
 
 - 32x32 pixel art baseline
 - Top-Down viewpoint (EtG and LoZ)
