@@ -7,3 +7,4 @@
 ## Packages
 - PixelPerfect Package (Needs to be enabled)
 - FMOD
+- (Cinemachine) 
