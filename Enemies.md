@@ -3,7 +3,7 @@ Golem strength is indicated by metal
 * Bronze / Normal
 * Silver / Hard 
 * Gold / Deadly
-* Platinum / FUUUUU
+* Platinum / REEEEEEEE
 
 Each tier should have a distinct personality
 i.e. Plats are posh, Stones are oppressed proletariat
