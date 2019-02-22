@@ -9,8 +9,8 @@
 |:---|:---|:---|
 | Movement | WASD | Left Joystick / D-Pad | 
 | Direction | Mouse Pointer | Right Joystick | 
-| Attack / Dig | Left MB | Right Trigger |
-| Special | Right MB | Right Bumper | 
+| Ability 1 / Dig | Left MB | Right Trigger |
+| Ability 2 | Right MB | Right Bumper | 
 | Dodge roll | Space | Left Trigger/Bumper | 
 | Taunt | Number Keys | Buttons | 
 
