@@ -5,14 +5,14 @@
 * What else?
 
 ## Controls
-| Action | Axis | Input |
+| Action | Keyboard | Controller |
 |:---|:---|:---|
-| Movement | | Left Joystick / D-Pad | 
-| Direction | | Right Joystick | 
-| Attack / Dig | | Right Trigger |
-| Special | | Right Bumper | 
-| Dodge roll | | Left Trigger/Bumper | 
-| Taunt | | Buttons | 
+| Movement | WASD | Left Joystick / D-Pad | 
+| Direction | Mouse Pointer | Right Joystick | 
+| Attack / Dig | Left MB | Right Trigger |
+| Special | Right MB | Right Bumper | 
+| Dodge roll | Space | Left Trigger/Bumper | 
+| Taunt | Number Keys | Buttons | 
 
 ## Classes
 * Demolitions (Felix)
